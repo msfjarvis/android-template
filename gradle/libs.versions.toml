@@ -90,11 +90,11 @@ build-spotless = "com.diffplug.spotless:spotless-plugin-gradle:8.12.0"
 #noinspection UnusedVersionCatalogEntry
 junit-bom = { module = "org.junit:junit-bom", version.ref = "junit" }
 #noinspection UnusedVersionCatalogEntry
-junit-jupiter-api = { module = "org.junit.jupiter:junit-jupiter-api" }
+junit-jupiter-api = { module = "org.junit.jupiter:junit-jupiter-api", version.ref = "junit" }
 #noinspection UnusedVersionCatalogEntry
-junit-jupiter-engine = { module = "org.junit.jupiter:junit-jupiter-engine" }
+junit-jupiter-engine = { module = "org.junit.jupiter:junit-jupiter-engine", version.ref = "junit" }
 #noinspection UnusedVersionCatalogEntry
-junit-platform-launcher = { module = "org.junit.platform:junit-platform-launcher" }
+junit-platform-launcher = { module = "org.junit.platform:junit-platform-launcher", version.ref = "junit" }
 #noinspection UnusedVersionCatalogEntry
 junit-legacy = "junit:junit:4.13.2"
 kotlin-stdlib = { module = "org.jetbrains.kotlin:kotlin-stdlib", version.ref = "kotlin" }

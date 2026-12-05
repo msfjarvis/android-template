@@ -19,6 +19,24 @@ android {
   defaultConfig.applicationId = "dev.msfjarvis.android.template"
   defaultConfig.testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
   buildFeatures.compose = true
+  testOptions.customSuites {
+    create("resourceSuite") {
+      targetVariants += "debug"
+      hostJar {
+        enableAndroidResources = true
+        dependencies {
+          implementation(libs.junit.jupiter.api)
+          implementation(libs.androidx.compose.runtime)
+        }
+      }
+      useJunitEngine {
+        includeEngines += "junit-jupiter"
+        enginesDependencies.add(libs.junit.jupiter.engine)
+        enginesDependencies.add(libs.junit.platform.launcher)
+      }
+      targets { create("default") }
+    }
+  }
   buildTypes.create("internal") {
     matchingFallbacks += "release"
     signingConfig = signingConfigs["debug"]
