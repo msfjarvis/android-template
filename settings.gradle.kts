@@ -40,6 +40,8 @@ plugins {
 }
 
 android {
+  // Keep in sync with the Kotlin version in libs.versions.toml.
+  kotlinGradlePluginVersion = "2.5.0"
   compileSdk {
     version = release(37) { minorApiLevel = 2 }
   }
