@@ -35,7 +35,7 @@ pluginManagement {
 
 plugins {
   // Keep in sync with the AGP version in libs.versions.toml.
-  id("com.android.settings") version "9.6.0-alpha08"
+  id("com.android.settings") version "9.6.0-alpha09"
   id("com.gradle.develocity") version "4.6.2"
 }
 
