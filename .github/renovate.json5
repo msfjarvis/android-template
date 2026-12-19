@@ -28,6 +28,11 @@
       "matchDepNames": [
         "com.google.devtools.ksp",
         "dev.drewhamilton.poko",
+        "com.android.tools.build:gradle",
+        "com.android.lint",
+        "com.android.test",
+        "com.android.settings",
+        "/^org\\.jetbrains\\.kotlin[:.]/",
         "org.jetbrains.kotlin:kotlin-gradle-plugin",
         "org.jetbrains.kotlin.plugin.compose",
         "org.jetbrains.kotlin.plugin.serialization",
@@ -64,6 +69,14 @@
     },
   ],
   "customManagers": [
+    {
+      "customType": "regex",
+      "managerFilePatterns": ["/(^|/)settings\\.gradle\\.kts$/"],
+      "matchStrings": ["kotlinGradlePluginVersion\\s*=\\s*\"(?<currentValue>[^\"]+)\""],
+      "datasourceTemplate": "maven",
+      "depNameTemplate": "org.jetbrains.kotlin:kotlin-gradle-plugin",
+      "versioningTemplate": "gradle",
+    },
     {
       "customType": "regex",
       "managerFilePatterns": [
